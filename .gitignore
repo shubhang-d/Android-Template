@@ -1,0 +1,11 @@
+# Android Studio
+*.iml
+.idea/
+.gradle/
+build/
+captures/
+
+# Generated files
+/app/build/
+**/build/
+**/generated/
